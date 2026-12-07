@@ -1,59 +1,59 @@
 {
   "op18_lw": {
-    "lastSuccessAt": "2026-12-06T23:48:49.782Z",
-    "lastAttemptAt": "2026-12-06T23:48:49.782Z",
+    "lastSuccessAt": "2026-12-07T05:33:58.401Z",
+    "lastAttemptAt": "2026-12-07T05:33:58.401Z",
     "lastAttemptFailed": false,
     "dataDate": "20261206",
     "source": "full"
   },
   "egb_lw": {
-    "lastSuccessAt": "2026-12-06T23:48:50.008Z",
-    "lastAttemptAt": "2026-12-06T23:48:50.008Z",
+    "lastSuccessAt": "2026-12-07T05:33:58.523Z",
+    "lastAttemptAt": "2026-12-07T05:33:58.523Z",
     "lastAttemptFailed": false,
     "dataDate": "20261206",
     "source": "full"
   },
   "eb05_lw_p": {
-    "lastSuccessAt": "2026-12-06T23:48:50.056Z",
-    "lastAttemptAt": "2026-12-06T23:48:50.056Z",
+    "lastSuccessAt": "2026-12-07T05:33:58.582Z",
+    "lastAttemptAt": "2026-12-07T05:33:58.582Z",
     "lastAttemptFailed": false,
     "dataDate": "20261118",
     "source": "full"
   },
   "eb05_lw": {
-    "lastSuccessAt": "2026-12-06T23:48:50.141Z",
-    "lastAttemptAt": "2026-12-06T23:48:50.141Z",
+    "lastSuccessAt": "2026-12-07T05:33:58.746Z",
+    "lastAttemptAt": "2026-12-07T05:33:58.746Z",
     "lastAttemptFailed": false,
     "dataDate": "20261118",
     "source": "full"
   },
   "eb05_p": {
-    "lastSuccessAt": "2026-12-06T23:48:50.289Z",
-    "lastAttemptAt": "2026-12-06T23:48:50.289Z",
+    "lastSuccessAt": "2026-12-07T05:33:58.901Z",
+    "lastAttemptAt": "2026-12-07T05:33:58.901Z",
     "lastAttemptFailed": false,
     "dataDate": "20261118",
     "source": "full"
   },
   "eb05": {
-    "lastSuccessAt": "2026-12-06T23:48:50.369Z",
-    "lastAttemptAt": "2026-12-06T23:48:50.369Z",
+    "lastSuccessAt": "2026-12-07T05:33:59.072Z",
+    "lastAttemptAt": "2026-12-07T05:33:59.072Z",
     "lastAttemptFailed": false,
     "dataDate": "20261118",
     "source": "full"
   },
   "op17_p": {
     "lastSuccessAt": null,
-    "lastAttemptAt": "2026-12-06T23:48:54.990Z",
+    "lastAttemptAt": "2026-12-07T05:34:02.761Z",
     "lastAttemptFailed": true
   },
   "op17": {
     "lastSuccessAt": null,
-    "lastAttemptAt": "2026-12-06T23:48:59.395Z",
+    "lastAttemptAt": "2026-12-07T05:34:06.238Z",
     "lastAttemptFailed": true
   },
   "op18_lw_p": {
-    "lastSuccessAt": "2026-12-06T23:48:59.618Z",
-    "lastAttemptAt": "2026-12-06T23:48:59.618Z",
+    "lastSuccessAt": "2026-12-07T05:34:06.429Z",
+    "lastAttemptAt": "2026-12-07T05:34:06.429Z",
     "lastAttemptFailed": false,
     "dataDate": "20261205",
     "source": "full"
