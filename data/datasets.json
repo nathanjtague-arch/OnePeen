@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:03:06.206Z",
+  "generatedAt": "2026-12-12T09:01:54.534Z",
   "defaultId": "op18_lw",
   "datasets": [
     {
@@ -18,9 +18,9 @@
       "period": "op18_lw",
       "prefix": "stats_op18_lw_",
       "urlBase": "https://cdn.cardkaizoku.com/stats/",
-      "query": "?v=20261211",
+      "query": "?v=20261212",
       "dated": true,
-      "lastDate": "20261211",
+      "lastDate": "20261212",
       "handsId": "op18_lw_p",
       "hasMatchups": true
     },
@@ -40,9 +40,9 @@
       "period": "egb_lw",
       "prefix": "stats_egb_lw_",
       "urlBase": "https://cdn.cardkaizoku.com/stats/",
-      "query": "?v=20261211",
+      "query": "?v=20261212",
       "dated": true,
-      "lastDate": "20261211",
+      "lastDate": "20261212",
       "handsId": null,
       "hasMatchups": true
     },
@@ -189,9 +189,9 @@
       "period": "unlimited_lw",
       "prefix": "stats_unlimited_lw_",
       "urlBase": "https://cdn.cardkaizoku.com/stats/",
-      "query": "?v=20261211",
+      "query": "?v=20261212",
       "dated": true,
-      "lastDate": "20261211",
+      "lastDate": "20261212",
       "handsId": null,
       "hasMatchups": true
     },
@@ -211,9 +211,9 @@
       "period": "op18_lw_p",
       "prefix": "stats_op18_lw_p_",
       "urlBase": "https://cdn.cardkaizoku.com/stats/",
-      "query": "?v=20261210",
+      "query": "?v=20261211",
       "dated": true,
-      "lastDate": "20261210",
+      "lastDate": "20261211",
       "hasMatchups": true
     }
   ]
