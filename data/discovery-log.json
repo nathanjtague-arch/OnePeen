@@ -1,12 +1,16 @@
 {
-  "at": "2026-12-29T01:24:45.404Z",
+  "at": "2026-12-29T14:20:08.539Z",
   "pageResponses": [
+    {
+      "url": "ranking_op18_lw_p_20261229T001514.json?v=20261229",
+      "status": 200
+    },
     {
       "url": "ranking_op18_lw_p_20261228T001526.json?v=20261228",
       "status": 200
     },
     {
-      "url": "ranking_op18_lw_p_20261227T001505.json?v=20261227",
+      "url": "ranking_op18_lw_20261229T001514.json?v=20261229",
       "status": 200
     },
     {
@@ -14,7 +18,7 @@
       "status": 200
     },
     {
-      "url": "ranking_op18_lw_20261227T001505.json?v=20261227",
+      "url": "ranking_eb06_lw_p_20261229T001514.json?v=20261229",
       "status": 200
     },
     {
@@ -22,97 +26,96 @@
       "status": 200
     },
     {
-      "url": "ranking_eb06_lw_p_20261227.json?v=20261227",
-      "status": 404
+      "url": "ranking_eb06_lw_20261229T001514.json?v=20261229",
+      "status": 200
     },
     {
       "url": "ranking_eb06_lw_20261228T114835.json?v=20261228",
       "status": 200
     },
     {
-      "url": "ranking_eb06_lw_20261227.json?v=20261227",
-      "status": 404
+      "url": "ranking_egb_lw_20261229T001514.json?v=20261229",
+      "status": 200
     },
     {
       "url": "ranking_egb_lw_20261228T001526.json?v=20261228",
       "status": 200
     },
     {
-      "url": "ranking_egb_lw_20261227T001505.json?v=20261227",
+      "url": "ranking_unlimited_lw_20261229T001514.json?v=20261229",
       "status": 200
     },
     {
       "url": "ranking_unlimited_lw_20261228T001526.json?v=20261228",
       "status": 200
-    },
-    {
-      "url": "ranking_unlimited_lw_20261227T001505.json?v=20261227",
-      "status": 200
     }
   ],
   "replayHeaderNames": [],
   "initialRequests": [
-    "https://cdn.cardkaizoku.com/stats/ranking_op18_lw_p_20261228T001526.json?v=20261228",
-    "https://cdn.cardkaizoku.com/stats/ranking_op18_lw_p_20261227T001505.json?v=20261227"
+    "https://cdn.cardkaizoku.com/stats/ranking_op18_lw_p_20261229T001514.json?v=20261229",
+    "https://cdn.cardkaizoku.com/stats/ranking_op18_lw_p_20261228T001526.json?v=20261228"
   ],
   "pageRequests": [
     "fetch https://auth.cardkaizoku.com/verify",
-    "fetch https://cdn.cardkaizoku.com/image_manifest.json?t=1798507486466",
+    "fetch https://cdn.cardkaizoku.com/image_manifest.json?t=1798554009605",
     "xhr https://www.cardkaizoku.com/cdn-cgi/rum?",
-    "xhr https://www.cardkaizoku.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.15595718946837933:1798506636:PgtQlMQ0lXa4fLMMltH40Ah-vzI4Jpd_rpZVSKChouU/a71501ccdb81c62a",
+    "xhr https://www.cardkaizoku.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.954425671509033:1798549847:wOoy5iPDtdhv41j60wDlhJ-gg89y4f4oszQN7crtqOw/a719719e08c4ffae",
     "fetch https://cdn.cardkaizoku.com/latest_video.txt",
     "fetch https://cdn.cardkaizoku.com/navbar/navmerch.json",
-    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798507486725",
-    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798507486726",
-    "xhr https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261217&st=env&sjk=2899885794815335",
-    "fetch https://cdn.cardkaizoku.com/card_data_v20261228T161540.json",
+    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798554009945",
+    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798554009946",
+    "xhr https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261217&st=env&sjk=6626186914893745",
+    "fetch https://cdn.cardkaizoku.com/stats/ranking_op18_lw_p_20261229T001514.json?v=20261229",
+    "fetch https://cdn.cardkaizoku.com/card_data_v20261229T061531.json",
+    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798554010307",
+    "fetch https://pagead2.googlesyndication.com/pagead/ping?e=1",
+    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVk1fGbbWSy2yecHQTQnW0QGGkpxWpJJGKZDee06bhgAdVoHLhXlhkMPhnZV8FnpLrDrsPbUqqRbcRhEMXW3CMnKcDRCOFwso-nnfHWMK8pbQosErt50bFEU2ShCBPQykk",
+    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVk1fGbbWSy2yecHQTQnW0QGGkpxWpJJGKZDee06bhgAdVoHLhXlhkMPhnZV8FnpLrDrsPbUqqRbcRhEMXW3CMnKcDRCOFwso-nnfHWMK8pbQosErt50bFEU2ShCBPQykk",
+    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVk1fGbbWSy2yecHQTQnW0QGGkpxWpJJGKZDee06bhgAdVoHLhXlhkMPhnZV8FnpLrDrsPbUqqRbcRhEMXW3CMnKcDRCOFwso-nnfHWMK8pbQosErt50bFEU2ShCBPQykk",
+    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVYND9sIj-5XLjaVK2gq3VoZw4WhFgo39-O3mKNBvW0-P2WmKaifyOKwLYPOnJntSYZHNU-TIy2Dn3bWhpWRFqdA3qR3NYBLWhKiJC--1C2pEAkQAuvHkfxTDnbNtMVIry",
     "fetch https://cdn.cardkaizoku.com/stats/ranking_op18_lw_p_20261228T001526.json?v=20261228",
-    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798507486924",
-    "fetch https://cdn.cardkaizoku.com/stats/ranking_op18_lw_p_20261227T001505.json?v=20261227",
-    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVmscRVf2gUB83gKq147JMvuBDpQt30rDEAs_B55tTHU7ZOKgUKsKtktxOwNJXwPfvAKhyHc6C5akkLChZ3TqQyg4LVpqdrajaj04zMiDQxmzxl7zoVxMjryQSLlY6NMf3",
-    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVmscRVf2gUB83gKq147JMvuBDpQt30rDEAs_B55tTHU7ZOKgUKsKtktxOwNJXwPfvAKhyHc6C5akkLChZ3TqQyg4LVpqdrajaj04zMiDQxmzxl7zoVxMjryQSLlY6NMf3",
-    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVmscRVf2gUB83gKq147JMvuBDpQt30rDEAs_B55tTHU7ZOKgUKsKtktxOwNJXwPfvAKhyHc6C5akkLChZ3TqQyg4LVpqdrajaj04zMiDQxmzxl7zoVxMjryQSLlY6NMf3",
-    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxV_4LH3RvKYVu43zbhsT1179tDSgQBVDkZ0IE_-R2nnPPDcNzr7TbgqVnT4Dzv1dd1FgOoT1L99npPZI-UoI_EW5wDFv4hBW9eWPnuoT-W1xDlGNmTwT3Qfos72HnAd3rQ",
     "fetch https://pagead2.googlesyndication.com/pagead/ping?e=1",
+    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVk1fGbbWSy2yecHQTQnW0QGGkpxWpJJGKZDee06bhgAdVoHLhXlhkMPhnZV8FnpLrDrsPbUqqRbcRhEMXW3CMnKcDRCOFwso-nnfHWMK8pbQosErt50bFEU2ShCBPQykk",
+    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVk1fGbbWSy2yecHQTQnW0QGGkpxWpJJGKZDee06bhgAdVoHLhXlhkMPhnZV8FnpLrDrsPbUqqRbcRhEMXW3CMnKcDRCOFwso-nnfHWMK8pbQosErt50bFEU2ShCBPQykk",
+    "fetch https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2",
+    "fetch https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4",
+    "fetch https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD",
+    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVk1fGbbWSy2yecHQTQnW0QGGkpxWpJJGKZDee06bhgAdVoHLhXlhkMPhnZV8FnpLrDrsPbUqqRbcRhEMXW3CMnKcDRCOFwso-nnfHWMK8pbQosErt50bFEU2ShCBPQykk",
+    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVk1fGbbWSy2yecHQTQnW0QGGkpxWpJJGKZDee06bhgAdVoHLhXlhkMPhnZV8FnpLrDrsPbUqqRbcRhEMXW3CMnKcDRCOFwso-nnfHWMK8pbQosErt50bFEU2ShCBPQykk",
+    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVtyTWhhfzFYwcQVZDB1h323k3KEMO0tFqTjcmEadBl7Q5GN-UdHBDV-VfaKvK7OzN-Ilkee3Szuoyj6BikheN1DLtrFd6T4w9GleHTlaPvnzVxBFw5y7ByGC5PW_GsoNU",
+    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVk1fGbbWSy2yecHQTQnW0QGGkpxWpJJGKZDee06bhgAdVoHLhXlhkMPhnZV8FnpLrDrsPbUqqRbcRhEMXW3CMnKcDRCOFwso-nnfHWMK8pbQosErt50bFEU2ShCBPQykk",
+    "fetch https://googleads4.g.doubleclick.net/pcs/view?xai=AKAOjsvKc9tDVKPP4p4rTXFT9oq5fcBRiR7YhTzHqvuyVLpiyzuQShHARmjICX2SQr2uSUviAJ-J5-VzNnOz3RLBlo6r627MU2R8uuWF4Aw6xEXyESSIZ7_8PDShvOgTrU",
+    "fetch https://googleads4.g.doubleclick.net/pcs/view?xai=AKAOjsvKc9tDVKPP4p4rTXFT9oq5fcBRiR7YhTzHqvuyVLpiyzuQShHARmjICX2SQr2uSUviAJ-J5-VzNnOz3RLBlo6r627MU2R8uuWF4Aw6xEXyESSIZ7_8PDShvOgTrU",
+    "fetch https://pagead2.googlesyndication.com/pcs/activeview?xai=AKAOjsuskHWtGqAwNgLF2bNgxrwy7B_ctmwNl-3XKiBmgwdUrUKdsfKxO-CRPftB-BuioXM6DTzaZhpzmyblEMyh6x2T5jz7mYfg6Noa0WuuR3n0v3iUIwY7CCJ",
+    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798554018188",
+    "fetch https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-later2",
+    "fetch https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-pagehide2",
+    "fetch https://pagead2.googlesyndication.com/pcs/activeview?xai=AKAOjsuskHWtGqAwNgLF2bNgxrwy7B_ctmwNl-3XKiBmgwdUrUKdsfKxO-CRPftB-BuioXM6DTzaZhpzmyblEMyh6x2T5jz7mYfg6Noa0WuuR3n0v3iUIwY7CCJ",
     "fetch https://pagead2.googlesyndication.com/pagead/ping?e=1",
-    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVmscRVf2gUB83gKq147JMvuBDpQt30rDEAs_B55tTHU7ZOKgUKsKtktxOwNJXwPfvAKhyHc6C5akkLChZ3TqQyg4LVpqdrajaj04zMiDQxmzxl7zoVxMjryQSLlY6NMf3",
-    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVmscRVf2gUB83gKq147JMvuBDpQt30rDEAs_B55tTHU7ZOKgUKsKtktxOwNJXwPfvAKhyHc6C5akkLChZ3TqQyg4LVpqdrajaj04zMiDQxmzxl7zoVxMjryQSLlY6NMf3",
-    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVmscRVf2gUB83gKq147JMvuBDpQt30rDEAs_B55tTHU7ZOKgUKsKtktxOwNJXwPfvAKhyHc6C5akkLChZ3TqQyg4LVpqdrajaj04zMiDQxmzxl7zoVxMjryQSLlY6NMf3",
-    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVmscRVf2gUB83gKq147JMvuBDpQt30rDEAs_B55tTHU7ZOKgUKsKtktxOwNJXwPfvAKhyHc6C5akkLChZ3TqQyg4LVpqdrajaj04zMiDQxmzxl7zoVxMjryQSLlY6NMf3",
-    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxUGHx3JQHKPTCqcp0vyAR8aiTAGb7JmiDdZSFkO0by78PFrsTezMwsIKo-mK-QC3ATXuU8HbvEzVTMWHaOl1OdcuRgNWX2USoAUoAIiWmd1k0_FHYZpc4z3MKXVoua_pdR",
-    "xhr https://fundingchoicesmessages.google.com/el/AGSKWxVmscRVf2gUB83gKq147JMvuBDpQt30rDEAs_B55tTHU7ZOKgUKsKtktxOwNJXwPfvAKhyHc6C5akkLChZ3TqQyg4LVpqdrajaj04zMiDQxmzxl7zoVxMjryQSLlY6NMf3",
-    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798507494455",
-    "fetch https://pagead2.googlesyndication.com/pagead/ping?e=1",
+    "fetch https://cdn.cardkaizoku.com/stats/ranking_op18_lw_20261229T001514.json?v=20261229",
+    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798554018496",
     "fetch https://cdn.cardkaizoku.com/stats/ranking_op18_lw_20261228T001526.json?v=20261228",
-    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798507494619",
-    "fetch https://cdn.cardkaizoku.com/stats/ranking_op18_lw_20261227T001505.json?v=20261227",
-    "fetch https://pagead2.googlesyndication.com/pagead/ping?e=1",
-    "fetch https://pagead2.googlesyndication.com/pagead/ping?e=1",
-    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798507497674",
-    "fetch https://pagead2.googlesyndication.com/pagead/ping?e=1",
-    "fetch https://cdn.cardkaizoku.com/stats/ranking_eb06_lw_p_20261228T114509.json?v=20261228",
-    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798507497926",
-    "fetch https://cdn.cardkaizoku.com/stats/ranking_eb06_lw_p_20261227.json?v=20261227",
-    "fetch https://pagead2.googlesyndication.com/pagead/ping?e=1",
-    "fetch https://pagead2.googlesyndication.com/pagead/ping?e=1",
-    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798507500890",
-    "fetch https://pagead2.googlesyndication.com/pagead/ping?e=1",
-    "fetch https://cdn.cardkaizoku.com/stats/ranking_eb06_lw_20261228T114835.json?v=20261228",
-    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798507501058",
-    "fetch https://cdn.cardkaizoku.com/stats/ranking_eb06_lw_20261227.json?v=20261227",
-    "fetch https://pagead2.googlesyndication.com/pagead/ping?e=1",
-    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798507504107",
-    "fetch https://pagead2.googlesyndication.com/pagead/ping?e=1",
-    "fetch https://cdn.cardkaizoku.com/stats/ranking_egb_lw_20261228T001526.json?v=20261228",
-    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798507504375",
-    "fetch https://cdn.cardkaizoku.com/stats/ranking_egb_lw_20261227T001505.json?v=20261227",
-    "fetch https://pagead2.googlesyndication.com/pagead/ping?e=1",
-    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798507507324",
-    "fetch https://pagead2.googlesyndication.com/pagead/ping?e=1",
-    "fetch https://cdn.cardkaizoku.com/stats/ranking_unlimited_lw_20261228T001526.json?v=20261228",
-    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798507507624",
-    "fetch https://cdn.cardkaizoku.com/stats/ranking_unlimited_lw_20261227T001505.json?v=20261227",
-    "fetch https://pagead2.googlesyndication.com/pagead/ping?e=1"
+    "fetch https://googleads.g.doubleclick.net/pagead/adview?ai=Cmr98o8Eza9KaCv3ejbYP2bWWqAGsgoK6iAG5z5eW_BXGp9PljA4QASCLorGnAWC7BqAB9c6b0T7IAQKpAianCNCfYzo-qAMByAPJBKoE-wFP0EWx8QDdiPbBCYd4o2",
+    "fetch https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2",
+    "fetch https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4",
+    "fetch https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD",
+    "fetch https://googleads.g.doubleclick.net/btr/view?ai=Cmr98o8Eza9KaCv3ejbYP2bWWqAGsgoK6iAG5z5eW_BXGp9PljA4QASCLorGnAWC7BqAB9c6b0T7IAQKpAianCNCfYzo-qAMByAPJBKoE-wFP0EWx8QDdiPbBCYd4o2KQGlS",
+    "fetch https://googleads4.g.doubleclick.net/pcs/view?xai=AKAOjst-MI9AW34fS_BXKSKo1kXQpsoFXe8ItbuI9GZcyoMAR72x1L0w7mOTmEiqGg-zC7nQxyQLZ6oPW6AF1UHjH9TxT2HNUfgRi3XStUCePSgUsMiAUex-x-8YR-zpUj",
+    "fetch https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2",
+    "fetch https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4",
+    "fetch https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD",
+    "fetch https://googleads4.g.doubleclick.net/pcs/view?xai=AKAOjst-MI9AW34fS_BXKSKo1kXQpsoFXe8ItbuI9GZcyoMAR72x1L0w7mOTmEiqGg-zC7nQxyQLZ6oPW6AF1UHjH9TxT2HNUfgRi3XStUCePSgUsMiAUex-x-8YR-zpUj",
+    "fetch https://pagead2.googlesyndication.com/pcs/activeview?xai=AKAOjsvQCQ-yDfGj3yLOsKqq2MKy4XbL9bPnmTsD-0YRfAlE_6Zg_8eIDbsEhndpCdgh0qXPN8VmPBHXug2P6x1OtYmjflNWaO4TFrLACOUZW0fByyso4sCLI0p",
+    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798554021412",
+    "fetch https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-later2",
+    "fetch https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-pagehide2",
+    "fetch https://pagead2.googlesyndication.com/pcs/activeview?xai=AKAOjsvQCQ-yDfGj3yLOsKqq2MKy4XbL9bPnmTsD-0YRfAlE_6Zg_8eIDbsEhndpCdgh0qXPN8VmPBHXug2P6x1OtYmjflNWaO4TFrLACOUZW0fByyso4sCLI0p",
+    "fetch https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-later2",
+    "fetch https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-pagehide2",
+    "fetch https://pagead2.googlesyndication.com/pcs/activeview?xai=AKAOjsvzzsfaSiIZCUVioGX91lTKpi1xkTv9UzCuglbfPHIi-5MjlUOKZhlVo40XTURuFGsusvIy9YTrVTwswCHbS4H76dcIRxjiqBfKtvstYRoivKjcWQIPaXQ",
+    "fetch https://cdn.cardkaizoku.com/stats/ranking_eb06_lw_p_20261229T001514.json?v=20261229",
+    "fetch https://cdn.cardkaizoku.com/manifest.json?t=1798554021897",
+    "fetch https://cdn.cardkaizoku.com/stats/ranking_eb06_lw_p_20261228T114509.json?v=20261228"
   ],
   "labels": [
     "OP18 · Last Week · Top 20% · Private",
@@ -134,61 +137,53 @@
     {
       "label": "OP18 · Last Week · All Lobbies",
       "requests": [
-        "https://cdn.cardkaizoku.com/stats/ranking_op18_lw_20261228T001526.json?v=20261228",
-        "https://cdn.cardkaizoku.com/stats/ranking_op18_lw_20261227T001505.json?v=20261227"
+        "https://cdn.cardkaizoku.com/stats/ranking_op18_lw_20261229T001514.json?v=20261229",
+        "https://cdn.cardkaizoku.com/stats/ranking_op18_lw_20261228T001526.json?v=20261228"
       ],
       "how": "select",
-      "result": "slug=op18_lw newest=20261228T001526"
+      "result": "slug=op18_lw newest=20261229T001514"
     },
     {
       "label": "EB06 · Last Week · Private",
       "requests": [
-        "https://cdn.cardkaizoku.com/stats/ranking_eb06_lw_p_20261228T114509.json?v=20261228",
-        "https://cdn.cardkaizoku.com/stats/ranking_eb06_lw_p_20261227.json?v=20261227"
+        "https://cdn.cardkaizoku.com/stats/ranking_eb06_lw_p_20261229T001514.json?v=20261229",
+        "https://cdn.cardkaizoku.com/stats/ranking_eb06_lw_p_20261228T114509.json?v=20261228"
       ],
       "how": "select",
-      "result": "slug=eb06_lw_p newest=20261228T114509"
+      "result": "slug=eb06_lw_p newest=20261229T001514"
     },
     {
       "label": "EB06 · Last Week · All Lobbies",
       "requests": [
-        "https://cdn.cardkaizoku.com/stats/ranking_eb06_lw_20261228T114835.json?v=20261228",
-        "https://cdn.cardkaizoku.com/stats/ranking_eb06_lw_20261227.json?v=20261227"
+        "https://cdn.cardkaizoku.com/stats/ranking_eb06_lw_20261229T001514.json?v=20261229",
+        "https://cdn.cardkaizoku.com/stats/ranking_eb06_lw_20261228T114835.json?v=20261228"
       ],
       "how": "select",
-      "result": "slug=eb06_lw newest=20261228T114835"
+      "result": "slug=eb06_lw newest=20261229T001514"
     },
     {
       "label": "EGB · Last Week · All Lobbies",
       "requests": [
-        "https://cdn.cardkaizoku.com/stats/ranking_egb_lw_20261228T001526.json?v=20261228",
-        "https://cdn.cardkaizoku.com/stats/ranking_egb_lw_20261227T001505.json?v=20261227"
+        "https://cdn.cardkaizoku.com/stats/ranking_egb_lw_20261229T001514.json?v=20261229",
+        "https://cdn.cardkaizoku.com/stats/ranking_egb_lw_20261228T001526.json?v=20261228"
       ],
       "how": "select",
-      "result": "slug=egb_lw newest=20261228T001526"
+      "result": "slug=egb_lw newest=20261229T001514"
     },
     {
       "label": "Unlimited · Last Week · All Lobbies",
       "requests": [
-        "https://cdn.cardkaizoku.com/stats/ranking_unlimited_lw_20261228T001526.json?v=20261228",
-        "https://cdn.cardkaizoku.com/stats/ranking_unlimited_lw_20261227T001505.json?v=20261227"
+        "https://cdn.cardkaizoku.com/stats/ranking_unlimited_lw_20261229T001514.json?v=20261229",
+        "https://cdn.cardkaizoku.com/stats/ranking_unlimited_lw_20261228T001526.json?v=20261228"
       ],
       "how": "select",
-      "result": "slug=unlimited_lw newest=20261228T001526"
+      "result": "slug=unlimited_lw newest=20261229T001514"
     }
   ],
   "defaultAssignment": {
     "label": "OP18 · Last Week · Private",
     "slug": "op18_lw_p"
   },
-  "retired": [
-    "eb05_lw_p",
-    "eb05_lw",
-    "eb05_p",
-    "eb05",
-    "op17_p",
-    "op17"
-  ],
   "manifestIds": [
     "op18_lw",
     "eb06_lw_p",
@@ -199,27 +194,27 @@
   ],
   "fetchSample": [
     {
-      "url": "https://cdn.cardkaizoku.com/stats/stats_op18_lw_20261228T001526.json?v=20261228",
+      "url": "https://cdn.cardkaizoku.com/stats/stats_op18_lw_20261229T001514.json?v=20261229",
       "status": "200 (in-page)"
     },
     {
-      "url": "https://cdn.cardkaizoku.com/stats/stats_eb06_lw_p_20261228T114509.json?v=20261228",
+      "url": "https://cdn.cardkaizoku.com/stats/stats_eb06_lw_p_20261229T001514.json?v=20261229",
       "status": "200 (in-page)"
     },
     {
-      "url": "https://cdn.cardkaizoku.com/stats/stats_eb06_lw_20261228T114835.json?v=20261228",
+      "url": "https://cdn.cardkaizoku.com/stats/stats_eb06_lw_20261229T001514.json?v=20261229",
       "status": "200 (in-page)"
     },
     {
-      "url": "https://cdn.cardkaizoku.com/stats/stats_egb_lw_20261228T001526.json?v=20261228",
+      "url": "https://cdn.cardkaizoku.com/stats/stats_egb_lw_20261229T001514.json?v=20261229",
       "status": "200 (in-page)"
     },
     {
-      "url": "https://cdn.cardkaizoku.com/stats/stats_unlimited_lw_20261228T001526.json?v=20261228",
+      "url": "https://cdn.cardkaizoku.com/stats/stats_unlimited_lw_20261229T001514.json?v=20261229",
       "status": "200 (in-page)"
     },
     {
-      "url": "https://cdn.cardkaizoku.com/stats/stats_op18_lw_p_20261227T001505.json?v=20261227",
+      "url": "https://cdn.cardkaizoku.com/stats/stats_op18_lw_p_20261228T001526.json?v=20261228",
       "status": "200 (in-page)"
     }
   ],

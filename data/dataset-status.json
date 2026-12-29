@@ -1,44 +1,44 @@
 {
   "op18_lw": {
-    "lastSuccessAt": "2026-12-29T01:25:15.566Z",
-    "lastAttemptAt": "2026-12-29T01:25:15.566Z",
+    "lastSuccessAt": "2026-12-29T14:20:40.639Z",
+    "lastAttemptAt": "2026-12-29T14:20:40.639Z",
     "lastAttemptFailed": false,
-    "dataDate": "20261228",
+    "dataDate": "20261229",
     "source": "full"
   },
   "egb_lw": {
-    "lastSuccessAt": "2026-12-29T01:25:15.939Z",
-    "lastAttemptAt": "2026-12-29T01:25:15.939Z",
+    "lastSuccessAt": "2026-12-29T14:20:41.079Z",
+    "lastAttemptAt": "2026-12-29T14:20:41.079Z",
     "lastAttemptFailed": false,
-    "dataDate": "20261228",
+    "dataDate": "20261229",
     "source": "full"
   },
   "op18_lw_p": {
-    "lastSuccessAt": "2026-12-29T01:25:16.256Z",
-    "lastAttemptAt": "2026-12-29T01:25:16.256Z",
+    "lastSuccessAt": "2026-12-29T14:20:41.648Z",
+    "lastAttemptAt": "2026-12-29T14:20:41.648Z",
     "lastAttemptFailed": false,
-    "dataDate": "20261227",
+    "dataDate": "20261228",
     "source": "full"
   },
   "unlimited_lw": {
-    "lastSuccessAt": "2026-12-29T01:25:16.104Z",
-    "lastAttemptAt": "2026-12-29T01:25:16.104Z",
+    "lastSuccessAt": "2026-12-29T14:20:41.332Z",
+    "lastAttemptAt": "2026-12-29T14:20:41.332Z",
     "lastAttemptFailed": false,
-    "dataDate": "20261228",
+    "dataDate": "20261229",
     "source": "full"
   },
   "eb06_lw_p": {
-    "lastSuccessAt": "2026-12-29T01:25:15.736Z",
-    "lastAttemptAt": "2026-12-29T01:25:15.736Z",
+    "lastSuccessAt": "2026-12-29T14:20:40.910Z",
+    "lastAttemptAt": "2026-12-29T14:20:40.910Z",
     "lastAttemptFailed": false,
-    "dataDate": "20261228",
+    "dataDate": "20261229",
     "source": "full"
   },
   "eb06_lw": {
-    "lastSuccessAt": "2026-12-29T01:25:15.779Z",
-    "lastAttemptAt": "2026-12-29T01:25:15.779Z",
+    "lastSuccessAt": "2026-12-29T14:20:41.002Z",
+    "lastAttemptAt": "2026-12-29T14:20:41.002Z",
     "lastAttemptFailed": false,
-    "dataDate": "20261228",
+    "dataDate": "20261229",
     "source": "full"
   }
 }
