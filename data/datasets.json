@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:36:05.701Z",
+  "generatedAt": "2026-12-31T13:45:21.270Z",
   "defaultId": "op18_lw",
   "datasets": [
     {
@@ -18,9 +18,9 @@
       "period": "op18_lw",
       "prefix": "stats_op18_lw_",
       "urlBase": "https://cdn.cardkaizoku.com/stats/",
-      "query": "?v=20261230",
+      "query": "?v=20261231",
       "dated": true,
-      "lastDate": "20261230",
+      "lastDate": "20261231",
       "handsId": "op18_lw_p",
       "hasMatchups": true
     },
@@ -40,9 +40,9 @@
       "period": "eb06_lw_p",
       "prefix": "stats_eb06_lw_p_",
       "urlBase": "https://cdn.cardkaizoku.com/stats/",
-      "query": "?v=20261230",
+      "query": "?v=20261231",
       "dated": true,
-      "lastDate": "20261230",
+      "lastDate": "20261231",
       "hasMatchups": true
     },
     {
@@ -61,9 +61,9 @@
       "period": "eb06_lw",
       "prefix": "stats_eb06_lw_",
       "urlBase": "https://cdn.cardkaizoku.com/stats/",
-      "query": "?v=20261230",
+      "query": "?v=20261231",
       "dated": true,
-      "lastDate": "20261230",
+      "lastDate": "20261231",
       "handsId": "eb06_lw_p",
       "hasMatchups": true
     },
@@ -83,9 +83,9 @@
       "period": "egb_lw",
       "prefix": "stats_egb_lw_",
       "urlBase": "https://cdn.cardkaizoku.com/stats/",
-      "query": "?v=20261230",
+      "query": "?v=20261231",
       "dated": true,
-      "lastDate": "20261230",
+      "lastDate": "20261231",
       "handsId": null,
       "hasMatchups": true
     },
@@ -105,9 +105,9 @@
       "period": "unlimited_lw",
       "prefix": "stats_unlimited_lw_",
       "urlBase": "https://cdn.cardkaizoku.com/stats/",
-      "query": "?v=20261230",
+      "query": "?v=20261231",
       "dated": true,
-      "lastDate": "20261230",
+      "lastDate": "20261231",
       "handsId": null,
       "hasMatchups": true
     },
@@ -127,9 +127,9 @@
       "period": "op18_lw_p",
       "prefix": "stats_op18_lw_p_",
       "urlBase": "https://cdn.cardkaizoku.com/stats/",
-      "query": "?v=20261229",
+      "query": "?v=20261230",
       "dated": true,
-      "lastDate": "20261229",
+      "lastDate": "20261230",
       "hasMatchups": true
     }
   ]
